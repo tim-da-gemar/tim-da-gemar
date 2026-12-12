@@ -1,5 +1,6 @@
 # Hi there 👋
-## Cofe
+## Huh?
+I **LOVE** to do things and yes even do things...
 <!--
 **tim-da-gemar/tim-da-gemar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
